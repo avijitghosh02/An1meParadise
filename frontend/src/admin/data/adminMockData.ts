@@ -25,7 +25,7 @@ const names = [
 export const adminOwner: AdminOwner = {
   id: 1,
   owner_name: "Sreejit Saha",
-  owner_mail: "workwithan1me.paradise@gmail.com",
+  owner_mail: "ani1meparadiseofficial@gmail.com",
   owner_mobile: "+91 62894 24388",
   role: "Owner & Manager",
   joined_at: "2026-01-05",

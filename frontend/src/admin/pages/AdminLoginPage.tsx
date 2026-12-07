@@ -35,8 +35,8 @@ const AdminLoginPage = () => {
     }
 
     // Static credentials for demonstration purposes
-    const ADMIN_EMAIL = "workwithan1me.paradise@gmail.com";
-    const ADMIN_PASSWORD = "An1meParadise@2026@gmail.com";
+    const ADMIN_EMAIL = "ani1meparadiseofficial@gmail.com";
+    const ADMIN_PASSWORD = "Admin@2026";
 
     if (form.email.trim() !== ADMIN_EMAIL || form.password !== ADMIN_PASSWORD) {
       setError("Invalid admin credentials");

@@ -55,7 +55,7 @@ const ContactPage = () => {
               <div className="rounded-lg bg-primary/10 p-3"><Mail className="h-5 w-5 text-primary" /></div>
               <div>
                 <h3 className="font-heading text-sm font-semibold">Email</h3>
-                <p className="text-sm text-muted-foreground">workwithan1me.paradise@gmail.com</p>
+                <p className="text-sm text-muted-foreground">ani1meparadiseofficial@gmail.com</p>
               </div>
             </div>
             <div className="flex items-start gap-4">
